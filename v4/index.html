@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Echt Mmaah. · Mmaah × Bibigo · Version 4</title>
+<link rel="icon" href="../tools/fonts/logo.svg">
+<style>
+@font-face{font-family:A;src:url("../tools/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:A;src:url("../tools/fonts/archivo-ext.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:K;src:url("../tools/fonts/BlackHanSans-Regular.ttf");font-display:swap}
+:root{--o:#FF4005;--p:#4F0423;--b:#3B8BFF;--g:#FDE233;--w:#fff;--rand:clamp(18px,4.6vw,80px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--p);color:var(--w);font:17px/1.55 A,system-ui,sans-serif;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+.d{font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:.86;letter-spacing:-.015em}
+.k{font-family:K;font-weight:400;font-synthesis:none}
+.mono{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--rand)}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:22px;padding:14px var(--rand);background:var(--p)}
+nav img{height:30px}nav a{color:var(--w);text-decoration:none}nav .sp{flex:1}
+nav .zur{background:var(--w);color:var(--p);border-radius:99px;padding:9px 16px}
+section{padding:clamp(70px,10vw,140px) 0}
+.weiss{background:#fff;color:var(--p)}.orange{background:var(--o)}
+.hero{text-align:center;padding-top:clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(56px,11vw,190px)}
+.hero h1 span{display:block}
+.hero .zunge{width:clamp(160px,18vw,280px);margin:28px auto 0}
+.hero p{max-width:40em;margin:26px auto 0;font-size:clamp(17px,1.4vw,21px);opacity:.9}
+h2.d{font-size:clamp(44px,7vw,116px);margin-bottom:.35em}
+.lead{font-size:clamp(17px,1.4vw,21px);max-width:40em}
+.regeln{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:34px}
+.regel{background:var(--p);color:var(--w);border-radius:18px;padding:20px}
+.regel b{display:block;font-weight:900;font-stretch:115%;text-transform:uppercase;font-size:17px;color:var(--g);margin-bottom:6px}
+.regel p{font-size:14px;line-height:1.4}
+.motive{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:34px}
+.motive figure{margin:0}
+.motive img{border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.motive figcaption{margin-top:10px;font-size:14px}
+.motive figcaption b{display:block;color:var(--b);font-weight:800}
+.filme{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.filme video{width:100%;border-radius:14px;background:#2a0313}
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.filter button{font:800 13px A;text-transform:uppercase;letter-spacing:.06em;color:var(--p);background:#fff;border:0;border-radius:99px;padding:10px 16px;cursor:pointer}
+.filter button.an{background:var(--g)}
+.galerie{columns:3 300px;column-gap:18px}
+.karte{break-inside:avoid;margin-bottom:18px;background:#fff;color:var(--p);border-radius:16px;overflow:hidden}
+.karte .bild{cursor:zoom-in;padding:12px;background:#f3eef0}
+.karte img,.karte video{width:100%;border-radius:6px}
+.karte .txt{padding:12px 16px 16px}
+.karte b{display:block;font-weight:900;font-stretch:112%;text-transform:uppercase;font-size:15px}
+.karte small{opacity:.7;font-size:13px}
+.karte .dl{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.karte .dl a{font-size:12px;font-weight:800;text-transform:uppercase;text-decoration:none;background:var(--p);color:#fff;padding:6px 11px;border-radius:7px}
+.karte .dl a.edit{background:var(--b)}
+.karte .dl a:hover{background:var(--o)}
+.boxen{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.box{background:#fff;color:var(--p);border-radius:16px;padding:22px}
+.box h3{font-weight:900;font-stretch:115%;text-transform:uppercase;font-size:18px;margin-bottom:6px;color:var(--o)}
+.box p{font-size:15px}
+footer{padding:36px var(--rand) 60px;font-size:14px;opacity:.7;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#lb{position:fixed;inset:0;z-index:100;background:#1b010cf2;display:none;place-items:center;padding:30px;cursor:zoom-out}
+#lb.an{display:grid}#lb img,#lb video{max-width:94vw;max-height:88vh;border-radius:8px}
+@media (max-width:900px){.regeln,.motive,.filme,.boxen{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.regeln,.motive,.filme,.boxen{grid-template-columns:1fr}nav a.h{display:none}}
+</style>
+</head>
+<body>
+<nav><a href="../"><img src="../tools/fonts/logo.svg" alt="Mmaah"></a><a class="mono h" href="#korrektur">Korrekturen</a><a class="mono h" href="#motive">Motive</a><a class="mono h" href="#stimme">Filme</a><a class="mono h" href="#assets">Assets</a><span class="sp"></span><a class="mono zur" href="../">← Versionen</a></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="mono" style="color:var(--g)">Version 4 · Mmaah × Bibigo</span>
+  <h1 class="d" style="margin-top:18px"><span style="color:var(--o)">Korrigiert</span><span style="font-size:.32em;margin:.12em 0">nach dem Feedback von</span><span style="color:var(--o)">Andreas.</span></h1>
+  <div class="k" style="font-size:clamp(70px,9vw,150px);line-height:1;margin-top:20px">선물</div>
+  <img class="zunge" src="img/ill_zunge.svg" alt="">
+  <p>Version 3 „Echt Mmaah.“ mit allen zehn Punkten aus Andreas Mail eingebaut: Store ab 10 € und Lieferando ab 15 € plus eigene Lieferando Fassung, das koreanische Wort immer über dem Mund, Nikolausmütze, Schneeflocken und Geschenke in Mmaah Optik, Mmaah × Bibigo, das Logo mit Korean Street Food und Filme mit junger Frauenstimme und Essszene.</p>
+</div></header>
+
+<section id="korrektur" class="weiss"><div class="wrap">
+  <span class="mono" style="color:var(--o)">Feedback Andreas, 04.12.</span>
+  <h2 class="d" style="margin-top:14px">Zehn <span style="color:var(--o)">Korrekturen.</span></h2>
+  <div class="regeln">
+    <div class="regel"><b>1. Store und Lieferando</b><p>Gratis im Store ab 10 €, bei Lieferando ab 15 €. Steht auf jedem Motiv, plus eigene Lieferando Fassung (Feed und Story).</p></div>
+    <div class="regel"><b>2. Wort über dem Mund</b><p>선물 und 먹자 stehen immer über dem Mund, die Zunge berührt die Zeichen nur von unten.</p></div>
+    <div class="regel"><b>3. Weihnachtlicher</b><p>Schneeflocken und Geschenke flach in den CI Farben, Schneefall in den Filmen.</p></div>
+    <div class="regel"><b>4. 선물 = Geschenk</b><p>Unter dem Mund steht die Übersetzung GESCHENK, bei 먹자 LASS UNS ESSEN. Auf dem Zeichen sitzt eine Nikolausmütze.</p></div>
+    <div class="regel"><b>5. 먹자 mit Mund</b><p>In der Lieferando Fassung und in der Essszene der Filme.</p></div>
+    <div class="regel"><b>6. Mmaah × Bibigo</b><p>Kooperation statt Supermarkt: Mmaah Logo, ×, Bibigo Logo.</p></div>
+    <div class="regel"><b>7. Mmaah zuerst</b><p>Mmaah steht immer links und größer, Bibigo danach und kleiner.</p></div>
+    <div class="regel"><b>8. Stäbchen und Nudeln</b><p>In jedem Film ziehen Stäbchen heiße Nudeln aus dem dampfenden Cup und schieben sie in den 먹자 Mund.</p></div>
+    <div class="regel"><b>9. Frauenstimme</b><p>Junge, sympathische deutsche Stimme (KI, Higgsfield ElevenLabs, Chloe) statt Julian.</p></div>
+    <div class="regel"><b>10. Klarere Schrift</b><p>Headline, Datum, dann zwei Angebotszeilen Store und Lieferando. Logo immer mit Korean Street Food.</p></div>
+  </div>
+</div></section>
+
+<section id="motive"><div class="wrap">
+  <span class="mono" style="color:var(--g)">Sechs Motive</span>
+  <h2 class="d" style="margin-top:14px">Vorbild <span style="color:var(--o)">→</span> Ramen.</h2>
+  <div class="motive">
+    <figure><img src="assets/v4_02_feed_gratis.png" alt="" loading="lazy"><figcaption><b>Gratis</b>Schon satt? Egal. Store ab 10 €, Lieferando ab 15 €.</figcaption></figure>
+    <figure><img src="assets/v4_08_lieferando_feed.png" alt="" loading="lazy"><figcaption><b>Lieferando Fassung</b>Lieber liefern lassen? 먹자 mit Mund.</figcaption></figure>
+    <figure><img src="assets/v4_03_story_fest.png" alt="" loading="lazy"><figcaption><b>Frohes Fest</b>Mit gratis Bibigo Ramen.</figcaption></figure>
+    <figure><img src="assets/v4_02_feed_sorten.png" alt="" loading="lazy"><figcaption><b>4 Sorten</b>Alle Cups mit Namen.</figcaption></figure>
+    <figure><img src="assets/v4_02_feed_upgrade.png" alt="" loading="lazy"><figcaption><b>Upgrade</b>Die Hand füttert den 선물 Mund.</figcaption></figure>
+    <figure><img src="assets/v4_03_story_spaeter.png" alt="" loading="lazy"><figcaption><b>Für später</b>Ramen für später.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="stimme" class="weiss"><div class="wrap">
+  <span class="mono" style="color:var(--o)">Filme · 15 s · Stimme · K-Pop Beat</span>
+  <h2 class="d" style="margin-top:14px">Mit <span style="color:var(--o)">Stimme.</span></h2>
+  <p class="lead">Zehn Filme aus den Assets: junge deutsche Frauenstimme (KI, Higgsfield ElevenLabs, Chloe), derselbe K-Pop Beat, unter der Stimme abgesenkt. Ablauf: 선물 Hook mit Mütze, das Plakat baut sich auf, Produktbühne mit Store und Lieferando, dann ziehen Stäbchen heiße Nudeln aus dem dampfenden Cup in den 먹자 Mund, zurück zum Plakat. Antippen zum Abspielen mit Ton.</p>
+  <div class="filme" id="filmeStimme"></div>
+</div></section>
+
+<section id="assets" class="weiss"><div class="wrap">
+  <span class="mono" style="color:var(--o)">Alle Assets Version 4</span>
+  <h2 class="d" style="margin-top:14px">Das <span style="color:var(--o)">Paket.</span></h2>
+  <div class="filter" id="filter"><button class="an" data-f="alle">Alle</button><button data-f="druck">Druck</button><button data-f="feed">Feed</button><button data-f="story">Story</button><button data-f="screen">Screens &amp; Google</button></div>
+  <div class="galerie" id="galerie"></div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="mono" style="color:var(--g)">Noch offen</span>
+  <div class="boxen">
+    <div class="box"><h3>Koreanisch</h3><p>선물 muss Andreas oder Sebastian noch freigeben. 먹자 ist freigegeben.</p></div>
+    <div class="box"><h3>Bibigo Logo</h3><p>Rundes grünes Bibigo Logo aus dem Netz (Händlerseite). Für den Druck die offizielle Datei von Bibigo oder Michelle anfragen.</p></div>
+    <div class="box"><h3>Partner</h3><p>Bibigo Freigabe, Lieferando Zusage, Liste der teilnehmenden Stores.</p></div>
+  </div>
+</div></section>
+
+<footer><span>Mmaah × Bibigo · Version 4 „Korrigiert.“ · Entwurf 04.12.2026</span><a href="../" style="color:#fff">Alle Versionen</a></footer>
+<div id="lb"></div>
+<script>
+const A = [
+  {f:"druck", d:"v4_01_kundenstopper_A1", t:"Kundenstopper A1", m:"594 × 841 mm + 3 mm Beschnitt", pdf:1},
+  {f:"druck", d:"v4_05_kassenschild_A5", t:"Kassenschild A5", m:"148 × 210 mm + 3 mm Beschnitt", pdf:1},
+  {f:"druck", d:"v4_07_sticker_60mm", t:"Sticker gelbe Welle", m:"60 mm + 2 mm Beschnitt", pdf:1},
+  {f:"feed", d:"v4_02_feed_gratis", t:"Feed · Gratis", m:"1080 × 1350", v:1},
+  {f:"feed", d:"v4_02_feed_sorten", t:"Feed · 4 Sorten", m:"1080 × 1350", v:1},
+  {f:"feed", d:"v4_02_feed_upgrade", t:"Feed · Upgrade", m:"1080 × 1350", v:1},
+  {f:"feed", d:"v4_08_lieferando_feed", t:"Feed · Lieferando", m:"1080 × 1350", v:1},
+  {f:"story", d:"v4_03_story_fest", t:"Story · Frohes Fest", m:"1080 × 1920", v:1},
+  {f:"story", d:"v4_03_story_upgrade", t:"Story · Upgrade", m:"1080 × 1920", v:1},
+  {f:"story", d:"v4_03_story_spaeter", t:"Story · Für später", m:"1080 × 1920", v:1},
+  {f:"story", d:"v4_08_lieferando_story", t:"Story · Lieferando", m:"1080 × 1920", v:1},
+  {f:"screen", d:"v4_06_screen_quer", t:"One Screen quer", m:"1920 × 1080", v:1},
+  {f:"screen", d:"v4_06_screen_hoch", t:"One Screen hoch", m:"1080 × 1920", v:1},
+  {f:"screen", d:"v4_04_google_post", t:"Google Business Post", m:"1200 × 900"},
+];
+document.getElementById('filmeStimme').innerHTML = A.filter(a => a.v).map(a =>
+  `<video src="assets/video/${a.d}_film.mp4" poster="assets/${a.d}.png" muted loop playsinline autoplay preload="metadata" title="${a.t} mit Stimme"></video>`).join('');
+document.getElementById('filmeStimme').addEventListener('click', e => { const v = e.target.closest('video'); if (!v) return; lb.innerHTML = `<video src="${v.src}" controls autoplay playsinline></video>`; lb.classList.add('an'); });
+const g = document.getElementById('galerie');
+g.innerHTML = A.map(a => `<div class="karte" data-f="${a.f}"><div class="bild" data-src="assets/${a.d}.png"><img src="assets/${a.d}.png" alt="${a.t}" loading="lazy"></div>
+  <div class="txt"><b>${a.t}</b><small>${a.m}</small><div class="dl"><a href="assets/${a.d}.png" download>PNG</a>${a.pdf ? `<a href="assets/${a.d}.pdf" target="_blank">PDF Druck</a>` : ''}${a.v ? `<a href="assets/video/${a.d}_film.mp4" download>Film mit Stimme</a>` : ''}</div></div></div>`).join('');
+document.getElementById('filter').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filter button').forEach(x => x.classList.toggle('an', x === b));
+  document.querySelectorAll('.karte').forEach(k => k.style.display = (b.dataset.f === 'alle' || k.dataset.f === b.dataset.f) ? '' : 'none'); });
+const lb = document.getElementById('lb');
+g.addEventListener('click', e => { const b = e.target.closest('.bild'); if (!b) return; lb.innerHTML = `<img src="${b.dataset.src}" alt="">`; lb.classList.add('an'); });
+lb.addEventListener('click', e => { if (e.target.tagName !== 'VIDEO') { lb.classList.remove('an'); lb.innerHTML = ''; } });
+addEventListener('keydown', e => { if (e.key === 'Escape') { lb.classList.remove('an'); lb.innerHTML = ''; } });
+</script>
+</body>
+</html>

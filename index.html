@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mmaah × Bibigo · Free Ramen · Versionen</title>
+<meta name="description" content="Mmaah x Bibigo Free Ramen Kampagne: alle Versionen auf einen Blick.">
+<link rel="icon" href="tools/fonts/logo.svg">
+<style>
+@font-face{font-family:A;src:url("tools/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:A;src:url("tools/fonts/archivo-ext.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:K;src:url("tools/fonts/BlackHanSans-Regular.ttf");font-display:swap}
+:root{--o:#ff4005;--p:#4f0423;--n:#1b010c;--g:#fde233;--c:#fcfaf7;--rand:clamp(16px,4.4vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--n);color:var(--c);font:16px/1.5 A,system-ui,sans-serif;min-height:100svh;display:flex;flex-direction:column}
+img,video{display:block;max-width:100%}
+.d{font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:.86;letter-spacing:-.02em}
+.k{font-family:K;font-weight:400;font-synthesis:none}
+.mono{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+header{padding:clamp(22px,3vw,40px) var(--rand) 0;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+header img{width:clamp(110px,10vw,150px)}
+header .mono{opacity:.7;text-align:right;line-height:1.7}
+.kopf{padding:clamp(28px,4vw,60px) var(--rand) clamp(20px,2.4vw,36px);display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.kopf h1{font-size:clamp(42px,6.4vw,118px)}
+.kopf h1 .k{color:var(--o);display:block;font-size:.9em;letter-spacing:0;margin-bottom:.1em}
+.kopf p{font-size:clamp(16px,1.2vw,20px);max-width:30em;opacity:.85;line-height:1.45}
+.covers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(12px,1.6vw,22px);padding:0 var(--rand) clamp(40px,6vw,90px);flex:1}
+.cover{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:min(78svh,820px);border-radius:30px;overflow:hidden;text-decoration:none;color:inherit;padding:clamp(22px,2.6vw,40px);isolation:isolate;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.cover:hover,.cover:focus-visible{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.cover:focus-visible{outline:4px solid var(--g);outline-offset:4px}
+.cover .bild{position:absolute;z-index:-1;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.cover:hover .bild{transform:scale(1.05)}
+.cover .oben{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cover .nr{font-weight:900;font-stretch:118%;font-size:clamp(70px,8vw,140px);line-height:.8;opacity:.25}
+.cover .pill{background:var(--c);color:var(--p);border-radius:99px;padding:8px 14px}
+.cover h2{font-size:clamp(46px,5vw,96px);margin-top:auto;padding-top:24px;text-shadow:0 4px 24px rgba(27,1,12,.35)}
+.cover .unten{margin-top:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.cover .unten p{max-width:24em;font-size:15px;line-height:1.45;opacity:.92}
+.cover .los{flex:none;width:64px;height:64px;border-radius:50%;background:var(--c);color:var(--p);display:grid;place-items:center;font-size:28px;font-weight:800;transition:transform .4s}
+.cover:hover .los{transform:rotate(-45deg)}
+.c1{background:var(--p)}
+.c1 .bild{right:-14%;top:16%;width:54%;border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(6deg)}
+.c1:hover .bild{transform:rotate(3deg) scale(1.04)}
+.c1 h2 .o{color:var(--o)}
+.c3{background:#fff;color:#4F0423}
+.c3 .bild{left:50%;top:8%;width:60%;translate:-50% 0}
+.c3 h2 .o{color:var(--o)}.c3 h2 .b{color:#3B8BFF}
+.c3 .pill{background:#4F0423;color:#fff}.c3 .los{background:#4F0423;color:#fff}
+.c2{background:#120008;padding:0}
+.c2 .bild{inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.c2::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,0,8,.35),transparent 28%,transparent 48%,rgba(18,0,8,.9))}
+.c2 .inhalt{display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:clamp(22px,2.6vw,40px)}
+.c2 h2 .o{color:var(--o)}
+.c2 .pill{background:var(--o);color:var(--c)}
+.neu{position:absolute;top:clamp(80px,9vw,140px);right:clamp(22px,2.6vw,40px);width:clamp(96px,8vw,130px);aspect-ratio:1;border-radius:50%;background:var(--g);color:var(--p);display:grid;place-items:center;text-align:center;font-weight:900;font-stretch:115%;font-size:clamp(17px,1.5vw,22px);line-height:.95;transform:rotate(12deg);text-transform:uppercase}
+.ki{position:absolute;right:16px;bottom:12px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.6}
+footer{padding:22px var(--rand);font-size:13px;opacity:.7;border-top:1px solid rgba(252,250,247,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <img src="tools/fonts/logo.svg" alt="Mmaah!">
+  <span class="mono">Mmaah × Bibigo · Free Ramen<br>Entwurf für Michelle &amp; Andreas</span>
+</header>
+<div class="kopf">
+  <div><span class="mono" style="color:var(--o)">Kampagne ab 15.12. · Übersicht</span>
+  <h1 class="d" style="margin-top:14px"><span class="k">선물</span>Vier Versionen.<br>Ein Geschenk.</h1></div>
+  <p>Gratis Bibigo Ramen zu jeder Bestellung ab 10 € im Store. Version 1 ist das komplette Asset Paket nach Michelles Brief. Version 2 „Ausgepackt.“ geht weiter: Key Visuals aus Midjourney und Higgsfield, eine 3D Szene, Kamerafahrten und ein Film mit Stimme. Version 3 „Echt Mmaah.“ folgt streng der Designsprache der echten Mmaah Plakate, Version 4 „Korrigiert.“ setzt Andreas Feedback dazu um. Jedes Standbild lässt sich im Editor fein justieren.</p>
+</div>
+<main class="covers">
+  <a class="cover c1" href="v1/">
+    <video class="bild" src="assets/video/02_insta_feed_fest.mp4" poster="assets/02_insta_feed_fest.png" muted loop playsinline autoplay></video>
+    <div class="oben"><span class="nr">1</span><span class="pill mono">Version 1</span></div>
+    <h2 class="d">Frohes Fest<br><span class="o">&amp; gratis</span><br>Ramen.</h2>
+    <div class="unten"><p>Alle Assets aus dem Brief: Kundenstopper A1, Instagram Feed und Story, Google Post, Kassenschild, Screens, Sticker, 8 Motion Videos mit K-Pop Beat.</p><span class="los" aria-hidden="true">→</span></div>
+  </a>
+  <a class="cover c2" href="v2/">
+    <img class="bild" src="v2/img/cover.jpg" alt="">
+    <span class="neu">3D &amp;<br>Stimme</span>
+    <div class="inhalt">
+      <div class="oben"><span class="nr">2</span><span class="pill mono">Version 2</span></div>
+      <div>
+        <h2 class="d">Ausge&shy;<span class="o">packt.</span></h2>
+        <div class="unten"><p>Weihnachten ist Auspacken. Der Cup kommt eingepackt wie ein koreanisches Geschenk und packt sich in 3D aus. Key Visuals, Kamerafahrten, Film mit Sprecher und demselben Beat.</p><span class="los" aria-hidden="true">→</span></div>
+      </div>
+    </div>
+    <span class="ki">Bildszene KI generiert, Produkt echt</span>
+  </a>
+  <a class="cover c3" href="v3/">
+    <img class="bild" src="v3/assets/v3_02_feed_upgrade.png" alt="">
+    <span class="neu" style="background:#3B8BFF;color:#fff">Mmaah<br>Style</span>
+    <div class="oben"><span class="nr">3</span><span class="pill mono">Version 3</span></div>
+    <h2 class="d">Echt<br><span class="o">Mmaah.</span></h2>
+    <div class="unten"><p>Nach der Designsprache der echten Plakate: Pepero, Oldenburg, die ersten 100 Gerichte, Hamburg, DJ. Mit Zunge, gelber Welle, Stickern und fliegenden Bites.</p><span class="los" aria-hidden="true">→</span></div>
+  </a>
+  <a class="cover c3 c4" href="v4/">
+    <img class="bild" src="v4/assets/v4_02_feed_upgrade.png" alt="">
+    <span class="neu" style="background:#FDE233;color:#4F0423">Neu<br>04.12.</span>
+    <div class="oben"><span class="nr">4</span><span class="pill mono">Version 4</span></div>
+    <h2 class="d">Korri&shy;<span class="o">giert.</span></h2>
+    <div class="unten"><p>Version 3 mit Andreas Feedback: Store ab 10 €, Lieferando ab 15 €, Wort über dem Mund mit Mütze, weihnachtlicher, Mmaah × Bibigo, Filme mit Frauenstimme und Essszene.</p><span class="los" aria-hidden="true">→</span></div>
+  </a>
+</main>
+<footer><span>Mmaah! · Entwurf, nicht freigegeben</span><span>선물 noch durch Andreas oder Sebastian freizugeben</span></footer>
+</body>
+</html>

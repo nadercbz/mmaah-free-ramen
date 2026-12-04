@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../tools/fonts/logo.svg">
+<title>Mmaah × Bibigo · Free Ramen Kampagne</title>
+<style>
+@font-face{font-family:A;src:url("../tools/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:A;src:url("../tools/fonts/archivo-ext.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:K;src:url("../tools/fonts/BlackHanSans-Regular.ttf")}
+:root{--aub:#4F0423;--aub2:#3a0219;--ora:#FF4005;--gel:#FDE233;--creme:#FCFAF7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--aub);color:#fff;font:17px/1.55 A,system-ui,sans-serif}
+a{color:var(--gel)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:50;background:rgba(58,2,25,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;gap:26px;height:62px}
+nav img{height:30px}
+nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em;opacity:.75}
+nav a:hover{opacity:1;color:var(--gel)}
+nav .sp{flex:1}
+h1,h2,h3{font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:.92;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5.4vw,72px);margin-bottom:28px}
+h2 o,h1 o{color:var(--ora);font-style:normal}
+h3{font-size:22px;margin-bottom:10px}
+.k{font-family:K;font-weight:400;font-synthesis:none}
+section{padding:96px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.hero{padding:64px 0 80px}
+.hero .grid{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(48px,7vw,104px)}
+.hero h1 .k{color:var(--ora);font-size:1.15em;display:block;margin-bottom:.08em}
+.hero p.lead{font-size:20px;margin:26px 0 30px;max-width:520px;opacity:.9}
+.hero img{width:100%;border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{border:1.5px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.tag.o{background:var(--ora);border-color:var(--ora)}
+.tag.g{background:var(--gel);border-color:var(--gel);color:var(--aub)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
+.fact{background:var(--aub2);border-radius:12px;padding:24px}
+.fact b{display:block;font-size:44px;font-weight:900;font-stretch:118%;color:var(--gel);line-height:1;margin-bottom:8px}
+.fact span{font-size:15px;opacity:.85}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.box{background:var(--aub2);border-radius:12px;padding:28px}
+.box ul{padding-left:20px}
+.box li{margin:6px 0}
+.steps{counter-reset:s;display:grid;gap:22px}
+.step{display:grid;grid-template-columns:80px 1fr;gap:24px;background:var(--aub2);border-radius:12px;padding:28px;align-items:start}
+.step::before{counter-increment:s;content:counter(s);font-size:58px;font-weight:900;font-stretch:118%;color:var(--ora);line-height:.85}
+.step p{opacity:.88;max-width:780px}
+.vgl{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:18px}
+.vgl figure{margin:0}
+.vgl img{width:100%;border-radius:8px;background:#fff;display:block}
+.vgl figcaption{font-size:13px;margin-top:6px;opacity:.75}
+.frei{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px;background:var(--aub);border-radius:8px;padding:18px}
+.frei img{width:100%;display:block;filter:drop-shadow(0 10px 14px rgba(0,0,0,.4))}
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filter button{font:700 14px A;text-transform:uppercase;letter-spacing:.04em;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.3);border-radius:99px;padding:8px 16px;cursor:pointer}
+.filter button.an{background:var(--ora);border-color:var(--ora)}
+.galerie{columns:3 320px;column-gap:22px}
+.karte{break-inside:avoid;margin-bottom:22px;background:var(--aub2);border-radius:12px;overflow:hidden}
+.karte .bild{cursor:zoom-in;background:repeating-conic-gradient(#2c0113 0 25%,#33021a 0 50%) 0 0/22px 22px;display:grid;place-items:center;padding:14px}
+.karte img,.karte video{width:100%;display:block;border-radius:4px}
+.karte .bild{position:relative}
+.play{position:absolute;left:22px;top:22px;background:var(--ora);color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.05em;padding:5px 10px;border-radius:99px}
+.karte .txt{padding:14px 18px 18px}
+.karte .txt b{display:block;font-weight:800;font-stretch:110%;text-transform:uppercase;font-size:15px}
+.karte .txt small{display:block;opacity:.7;font-size:13px;margin:3px 0 10px}
+.karte .dl{display:flex;gap:8px;flex-wrap:wrap}
+.karte .dl a{font-size:12px;font-weight:800;text-transform:uppercase;text-decoration:none;background:rgba(255,255,255,.1);color:#fff;padding:5px 10px;border-radius:6px}
+.karte .dl a:hover{background:var(--ora)}
+.karte .dl a.edit{background:#FDE233;color:#4F0423}
+.karte .dl a.edit:hover{background:#fff}
+.texte{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.texte .box h3{font-size:18px;color:var(--gel)}
+.texte .box p{font-size:15px;margin:8px 0;opacity:.92}
+.texte .box .meta{font-size:13px;opacity:.7}
+.pflicht{margin-top:22px;border-left:4px solid var(--gel);padding:14px 18px;background:var(--aub2);border-radius:0 10px 10px 0;font-size:15px}
+.offen{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.offen .box{border-top:5px solid var(--ora)}
+.offen .box b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--gel);margin-bottom:6px}
+.ordner{font:14px/1.7 ui-monospace,Menlo,monospace;background:#22010f;border-radius:12px;padding:24px;white-space:pre;overflow:auto}
+footer{padding:40px 0 60px;opacity:.6;font-size:14px}
+#lb{position:fixed;inset:0;background:rgba(20,0,8,.94);display:none;place-items:center;z-index:100;cursor:zoom-out;padding:30px}
+#lb.an{display:grid}
+#lb img,#lb video{max-width:96vw;max-height:88vh;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#lb div{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.05em}
+@media (max-width:640px){.facts{grid-template-columns:1fr 1fr}.fact{padding:16px;min-width:0}.fact b{font-size:30px}.vgl,.frei{min-width:0}body{overflow-x:hidden}}
+@media (max-width:900px){.hero .grid,.two,.vgl,.texte,.offen{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.frei{grid-template-columns:1fr 1fr}nav a.h{display:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="../" style="display:flex"><img src="../tools/fonts/logo.svg" alt="Mmaah"></a>
+  <a class="h" href="../">← Versionen</a>
+  <a class="h" href="#auftrag">Auftrag</a>
+  <a class="h" href="#vorgehen">Vorgehen</a>
+  <a href="#assets">Assets</a>
+  <a class="h" href="#texte">Texte</a>
+  <a class="h" href="#offen">Offen</a>
+  <span class="sp"></span>
+  <span class="tag g">Entwurf 03.12.2026</span>
+</div></nav>
+
+<header class="hero"><div class="wrap grid">
+  <div>
+    <h1><span class="k">선물</span>Free Ramen <o>× Bibigo</o></h1>
+    <p class="lead">Ein Bibigo Ramen Cup gratis zu jeder Bestellung ab 10 €, ab 15.12. Hier siehst du alles, was ich aus Michelles Mail gebaut habe: Plan, Produktfotos, alle Assets und die Texte.</p>
+    <div class="tags">
+      <span class="tag o">12 Assets</span><span class="tag g">8 Motion Videos</span><span class="tag">3 Druck PDFs</span><span class="tag">3 Headlines</span><span class="tag">Mmaah CI</span>
+    </div>
+  </div>
+  <video src="../assets/video/06_screen_quer.mp4" poster="../assets/06_screen_quer.png" muted loop playsinline autoplay style="width:100%;border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.45)"></video>
+</div></header>
+
+<section id="auftrag"><div class="wrap">
+  <h2>Der <o>Auftrag</o></h2>
+  <div class="facts">
+    <div class="fact"><b>8.000</b><span>Cups stellt Bibigo</span></div>
+    <div class="fact"><b>15.12.</b><span>Start, bis der Vorrat aufgebraucht ist</span></div>
+    <div class="fact"><b>10 €</b><span>Mindestbestellung im Store (Lieferando 15 €, noch offen)</span></div>
+    <div class="fact"><b>15</b><span>Stores: 12 in Berlin, 3 Franchise</span></div>
+  </div>
+  <div class="two" style="margin-top:28px">
+    <div class="box">
+      <h3>Aus der Mail</h3>
+      <p style="opacity:.85;font-size:15px;margin-bottom:10px">„Free Ramen Campaign for Berlin (+ Franchise Stores)“ · Michelle Natte, weitergeleitet von Andreas Lechle</p>
+      <ul>
+        <li>Ziel: mehr Leute in die Stores holen</li>
+        <li>Idee: ein Weihnachtsgeschenk, das man mit nach Hause nimmt</li>
+        <li>Berlin 6.500 Cups, also rund 540 pro Store, Franchise je 500</li>
+        <li>KPI: Bestellungen pro Tag, verglichen mit den anderen Stores und mit November</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Gewünschte Assets</h3>
+      <ul>
+        <li>A1 Kundenstopper vor jedem Store</li>
+        <li>Instagram Ads mit Geo Targeting, 2 bis 3 km um jeden Store</li>
+        <li>Google Business Profil Post</li>
+        <li>Schild am Ramen Stapel an der Kasse und ein Asset für den One Screen</li>
+        <li>Optional: Sticker „Ein Geschenk von Mmaah!“ auf jedem Cup</li>
+        <li>Koreanische Typo: 선물 (Geschenk) oder 라면</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="vorgehen"><div class="wrap">
+  <h2>So bin ich <o>vorgegangen</o></h2>
+  <div class="steps">
+    <div class="step"><div>
+      <h3>Mail lesen und planen</h3>
+      <p>Den Brief habe ich auf Mechanik, Formate und offene Fragen heruntergebrochen, dann Projekt 152 angelegt und einen Plan geschrieben (<code>brief/PLAN.md</code>). Danach die Mmaah Regeln aus dem Marketing Agent (Projekt 104) gelesen: Farben, Schrift, Blocksatz und dass jedes koreanische Wort freigegeben werden muss.</p>
+    </div></div>
+    <div class="step"><div>
+      <h3>Bessere Produktfotos</h3>
+      <p>Das Bild in der Mail war klein und unscharf. Bei Ocado UK habe ich dieselben vier Cups (EU Version) als frontale Packshots in 1280 px gefunden und heruntergeladen.</p>
+      <div class="vgl">
+        <figure><img src="../referenz/bibigo_cups_aus_mail.png" alt=""><figcaption>Vorher: Bild aus der Mail</figcaption></figure>
+        <figure><img src="../produktfotos/original/bibigo_kimchi.webp" alt="" style="max-height:340px;object-fit:contain"><figcaption>Nachher: Ocado Packshot, 1280 × 1280 px</figcaption></figure>
+      </div>
+    </div></div>
+    <div class="step"><div>
+      <h3>Sauber freistellen</h3>
+      <p>Freigestellt mit Apple Vision, wie in den Regeln festgelegt, kein Farbschlüssel. Den weißen Rand an den Kanten habe ich herausgerechnet und das Ergebnis auf Aubergine geprüft.</p>
+      <div class="frei">
+        <img src="../produktfotos/frei/bibigo_kimchi.png" alt="Kimchi">
+        <img src="../produktfotos/frei/bibigo_kbbq.png" alt="K-BBQ">
+        <img src="../produktfotos/frei/bibigo_extraspicy.png" alt="Extra Spicy Kimchi">
+        <img src="../produktfotos/frei/bibigo_kchicken.png" alt="K-Chicken">
+      </div>
+    </div></div>
+    <div class="step"><div>
+      <h3>Design im Mmaah Look</h3>
+      <p>Aubergine als Grund, Headlines in Versalien im Mmaah Blocksatz (jede Zeile gleich breit). Unten läuft ein oranges Geschenkband mit <span class="k" style="color:var(--ora)">선물</span>, auf dem die Cups stehen. Daneben steht der echte Mmaah Bucket als Essen, dazu ein gelbes Siegel „Gratis Ramen Cup“. Die drei Headlines aus dem Brief habe ich alle umgesetzt.</p>
+    </div></div>
+    <div class="step"><div>
+      <h3>Alle Formate aus einer Vorlage</h3>
+      <p>Jedes Asset ist eine HTML Seite und wird mit Chrome gerendert (<code>tools/bauen.py</code>). Eine Textänderung erscheint damit nach einem Befehl in allen Formaten. Die Druckformate gibt es als PDF in Originalgröße mit Beschnitt.</p>
+    </div></div>
+    <div class="step"><div>
+      <h3>Motion Graphics für Feed, Story und Screens</h3>
+      <p>Aus den fertigen Layouts habe ich mit HyperFrames 8 animierte Videos gemacht, je 10 Sekunden (<code>tools/video_bauen.py</code>). Im ersten Bild steht schon das große <span class="k" style="color:var(--ora)">선물</span> als Hook und zoomt durch die Kamera. Danach springen die Cups nacheinander aufs Band, der leere Mmaah Bucket fällt von oben und federt auf, und dann fallen die Chicken Bites hinein, bis er voll ist (echte Bildfolge von der Mmaah Website, 61 Bilder). Die Headline kommt Zeile für Zeile, das Siegel knallt auf, und die Cups hüpfen noch einmal. Das letzte Bild ist genau das Plakat, deshalb läuft das Video sauber in Schleife. Musik: ein K-Pop Beat mit 808, Trap Hi-Hats und Synth Hook (ElevenLabs Music über Higgsfield, 120 BPM). Der Ausschnitt ist so gewählt, dass der Drop genau dann kommt, wenn der Bucket aufs Band knallt. Die Effekte Pop, Whoosh und Stempel hat der Agent MotionStudio gebaut. Alles gemastert auf -14 LUFS. Die Stories halten oben und unten je 250 px frei für die Instagram Leisten.</p>
+    </div></div>
+  </div>
+</div></section>
+
+<section id="assets"><div class="wrap">
+  <h2>Alle <o>Assets</o></h2>
+  <div class="filter" id="filter">
+    <button class="an" data-f="alle">Alle</button>
+    <button data-f="druck">Druck</button>
+    <button data-f="feed">Instagram Feed</button>
+    <button data-f="story">Instagram Story</button>
+    <button data-f="google">Google</button>
+    <button data-f="screen">Screens</button>
+  </div>
+  <div class="galerie" id="galerie"></div>
+</div></section>
+
+<section id="texte"><div class="wrap">
+  <h2>Die <o>Texte</o></h2>
+  <div class="texte">
+    <div class="box"><h3>Ad A · Frohes Fest</h3>
+      <p>Frohes Fest von Mmaah! Ab 15.12. gibt's zu jeder Bestellung ab 10 € einen Bibigo Ramen Cup gratis dazu. Kimchi, K-BBQ, Extra Spicy Kimchi oder K-Chicken, für zu Hause, wenn der Hunger wiederkommt. Solange der Vorrat reicht.</p>
+      <p class="meta">Headline: Gratis Ramen zu deiner Bestellung · Button: Route planen</p></div>
+    <div class="box"><h3>Ad B · <span class="k">선물</span> für dich</h3>
+      <p>선물 heißt Geschenk. Und genau das bekommst du ab 15.12. bei uns: einen Bibigo Ramen Cup gratis zu jeder Bestellung ab 10 €. Erst Korean Fried Chicken, später Ramen. Solange der Vorrat reicht.</p>
+      <p class="meta">Headline: Dein Geschenk wartet im Store · Button: Route planen</p></div>
+    <div class="box"><h3>Ad C · Kennst du schon Bibigo?</h3>
+      <p>Kennst du schon die neuen Bibigo Ramyun Cups? Ab 15.12. kannst du sie gratis testen: ein Cup zu jeder Bestellung ab 10 € bei Mmaah. Solange der Vorrat reicht.</p>
+      <p class="meta">Headline: Gratis zum Testen · Button: Route planen</p></div>
+    <div class="box"><h3>Google Business Post</h3>
+      <p><b>Gratis Ramen zum Fest.</b> Ab 15.12. schenken wir dir zu jeder Bestellung ab 10 € einen Bibigo Ramen Cup. Vier Sorten: Original Kimchi, K-BBQ, Extra Spicy Kimchi und K-Chicken. Pro Bestellung ein Cup, solange der Vorrat reicht, nur in teilnehmenden Stores.</p>
+      <p class="meta">Typ: Angebot · 15.12.2026 bis Vorrat aufgebraucht · Button: Route</p></div>
+    <div class="box"><h3>Kassenschild und Sticker</h3>
+      <p>Schild: <span class="k">선물</span> FÜR DICH · Ab 15.12. zu jeder Bestellung ab 10 € im Store</p>
+      <p>Sticker: <span class="k">선물</span> · EIN GESCHENK VON MMAAH!</p></div>
+    <div class="box"><h3>Lieferando</h3>
+      <p>Sobald Lieferando zusagt, ersetze ich überall „ab 10 € im Store“ durch „ab 15 € auf Lieferando“ und baue dafür eigene Varianten.</p></div>
+  </div>
+  <div class="pflicht"><b>Pflichtzeile auf jedem Asset:</b> Ab 10 € Bestellwert im Store. Pro Bestellung ein Ramen Cup. Solange der Vorrat reicht. Nur in teilnehmenden Stores.</div>
+</div></section>
+
+<section id="offen"><div class="wrap">
+  <h2>Noch <o>offen</o></h2>
+  <div class="offen">
+    <div class="box"><b>Koreanisch</b>Das Wort 선물 müssen Andreas oder Sebastian freigeben, bevor es nach außen geht. Das ist eine feste Mmaah Regel.</div>
+    <div class="box"><b>Lieferando</b>Ist noch nicht bestätigt. Deshalb steht auf allen Assets bisher nur „im Store“.</div>
+    <div class="box"><b>Stores</b>Für die Geo Ads und den Kundenstopper brauchen wir die Liste der teilnehmenden Stores.</div>
+    <div class="box"><b>Bibigo</b>Die Bibigo Marke ist auf den Cups zu sehen. Bibigo sollte die Motive einmal absegnen.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Wo alles <o>liegt</o></h2>
+  <div class="ordner">Projects/152_Mmaah Free Ramen Kampagne/
+├── brief/PLAN.md                 Plan und Brief
+├── referenz/                     Bild aus der Mail, Mmaah Logo
+├── produktfotos/original/        4 Cups von Ocado, 1280 px
+├── produktfotos/frei/            Freisteller mit Alpha
+├── assets/                       alle PNGs, PDFs und TEXTE.md
+├── tools/bauen.py                rendert alle Formate neu
+├── tools/freistellen.py          Apple Vision Freisteller
+└── site/index.html               diese Seite</div>
+</div></section>
+
+<footer><div class="wrap">Mmaah × Bibigo Free Ramen · Entwurf von Nader · 03.12.2026 · nichts freigegeben</div></footer>
+
+<div id="lb"><img alt=""><video controls loop playsinline></video><div></div></div>
+
+<script>
+const A = [
+  {f:"druck", d:"01_kundenstopper_A1", t:"Kundenstopper A1", m:"594 × 841 mm + 3 mm Beschnitt", pdf:true},
+  {f:"druck", d:"05_kassenschild_A5", t:"Kassenschild A5", m:"148 × 210 mm + 3 mm Beschnitt, am Ramen Stapel", pdf:true},
+  {f:"druck", d:"07_sticker_60mm", t:"Sticker rund", m:"60 mm + 2 mm Beschnitt, auf jedem Cup", pdf:true},
+  {f:"feed", d:"02_insta_feed_fest", t:"Feed · Frohes Fest", m:"1080 × 1350 · 10 s Motion", v:true},
+  {f:"feed", d:"02_insta_feed_dich", t:"Feed · 선물 für dich", m:"1080 × 1350 · 10 s Motion", v:true},
+  {f:"feed", d:"02_insta_feed_kennst", t:"Feed · Kennst du schon", m:"1080 × 1350 · 10 s Motion", v:true},
+  {f:"story", d:"03_insta_story_fest", t:"Story · Frohes Fest", m:"1080 × 1920 · 10 s Motion", v:true},
+  {f:"story", d:"03_insta_story_dich", t:"Story · 선물 für dich", m:"1080 × 1920 · 10 s Motion", v:true},
+  {f:"story", d:"03_insta_story_kennst", t:"Story · Kennst du schon", m:"1080 × 1920 · 10 s Motion", v:true},
+  {f:"google", d:"04_google_post", t:"Google Business Post", m:"1200 × 900"},
+  {f:"screen", d:"06_screen_quer", t:"One Screen quer", m:"1920 × 1080 · 10 s Motion", v:true},
+  {f:"screen", d:"06_screen_hoch", t:"One Screen hoch", m:"1080 × 1920 · 10 s Motion", v:true},
+];
+const g = document.getElementById('galerie');
+g.innerHTML = A.map(a => `<div class="karte" data-f="${a.f}">
+  <div class="bild" data-src="../assets/${a.d}.png" data-v="${a.v ? '../assets/video/' + a.d + '.mp4' : ''}" data-t="${a.t}">${a.v
+      ? `<video src="../assets/video/${a.d}.mp4" poster="../assets/${a.d}.png" muted loop playsinline autoplay preload="metadata"></video><span class="play">▶ Motion</span>`
+      : `<img src="../assets/${a.d}.png" alt="${a.t}" loading="lazy">`}</div>
+  <div class="txt"><b>${a.t}</b><small>${a.m}</small><div class="dl">
+    ${a.v ? `<a href="../assets/video/${a.d}.mp4" download>MP4</a>` : ''}<a href="../assets/${a.d}.png" download>PNG</a>${a.pdf ? `<a href="../assets/${a.d}.pdf" target="_blank">PDF Druck</a>` : ''}<a href="../edit/?a=v1/${a.d}" class="edit" aria-label="${a.t} im Editor bearbeiten">Edit</a>
+  </div></div></div>`).join('');
+document.getElementById('filter').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filter button').forEach(x => x.classList.toggle('an', x === b));
+  document.querySelectorAll('.karte').forEach(k => k.style.display = (b.dataset.f === 'alle' || k.dataset.f === b.dataset.f) ? '' : 'none');
+});
+const lb = document.getElementById('lb');
+g.addEventListener('click', e => {
+  const b = e.target.closest('.bild'); if (!b) return;
+  const im = lb.querySelector('img'), vi = lb.querySelector('video');
+  if (b.dataset.v) { im.style.display = 'none'; vi.style.display = ''; vi.src = b.dataset.v; vi.muted = false; vi.play(); }
+  else { vi.pause(); vi.style.display = 'none'; im.style.display = ''; im.src = b.dataset.src; }
+  lb.querySelector('div').textContent = b.dataset.t; lb.classList.add('an');
+});
+lb.addEventListener('click', e => { if (e.target.tagName === 'VIDEO') return; lb.querySelector('video').pause(); lb.classList.remove('an'); });
+addEventListener('keydown', e => { if (e.key === 'Escape') { lb.querySelector('video').pause(); lb.classList.remove('an'); } });
+</script>
+</body>
+</html>
