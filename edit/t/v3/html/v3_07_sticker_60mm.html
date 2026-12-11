@@ -1,0 +1,51 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><style>
+@font-face{font-family:A;src:url("../../fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:A;src:url("../../fonts/archivo-ext.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:K;src:url("../../fonts/BlackHanSans-Regular.ttf")}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:transparent}
+.art{position:relative;overflow:hidden;container-type:size;font-family:A}
+.abs{position:absolute}
+.stapel{position:absolute;display:flex;flex-direction:column}
+.stapel.mitte{align-items:center;text-align:center}
+.stapel.fluss{position:relative;left:auto!important;top:auto!important}
+.spalte{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.z{display:block;width:max-content;white-space:nowrap;font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:.84;letter-spacing:-.01em}
+.z.k{font-family:K;font-weight:400;font-synthesis:none;font-stretch:100%;letter-spacing:0;line-height:.95;text-transform:none}
+.z+.z{margin-top:.06em}
+.reihe{display:flex;align-items:stretch;margin-top:.06em}
+.senk{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:.84;white-space:nowrap;text-align:center}
+.tag{display:flex;flex-direction:column;align-items:center;font-weight:800;font-stretch:108%;text-transform:uppercase;letter-spacing:.02em}
+.tag .l{display:flex;align-items:center;gap:.6em;width:100%}
+.tag .l::before,.tag .l::after{content:"";flex:1;height:.12em;background:currentColor}
+.sticker{position:absolute;filter:drop-shadow(.45cqw 0 0 #fff) drop-shadow(-.45cqw 0 0 #fff) drop-shadow(0 .45cqw 0 #fff) drop-shadow(0 -.45cqw 0 #fff) drop-shadow(0 .8cqw 1.4cqw rgba(0,0,0,.25))}
+.welle{position:absolute;display:grid;place-items:center;text-align:center}
+.welle svg{position:absolute;inset:0;width:100%;height:100%}
+.welle .in{position:relative;font-weight:900;font-stretch:112%;text-transform:uppercase;line-height:.95}
+.label{position:absolute;line-height:1.1}
+.label b{display:block;font-weight:800;font-stretch:100%;color:#3B8BFF}
+.label span{font-weight:700;font-stretch:100%;color:#4F0423}
+.pflicht{position:absolute;font-weight:500;line-height:1.3}
+.schatten{filter:drop-shadow(0 1.2cqw 1.6cqw rgba(0,0,0,.28))}
+</style></head>
+<body><div class="art" style="width:242px;height:242px;background:transparent"><div class="welle" data-a="stamp" data-t="0" data-rot="0" style="left:2cqw;top:2cqw;width:96cqw;height:96cqw;transform:rotate(0deg);color:#4F0423"><svg viewBox="0 0 100 100"><polygon fill="#FDE233" points="96.00,50.00 96.90,51.23 97.69,52.50 98.30,53.80 98.67,55.12 98.77,56.42 98.57,57.69 98.09,58.91 97.34,60.06 96.36,61.13 95.24,62.12 94.02,63.04 92.80,63.91 91.64,64.75 90.61,65.59 89.75,66.46 89.10,67.41 88.66,68.44 88.43,69.58 88.37,70.83 88.44,72.19 88.58,73.64 88.72,75.15 88.80,76.66 88.75,78.15 88.52,79.56 88.08,80.84 87.42,81.96 86.53,82.89 85.42,83.61 84.14,84.14 82.72,84.48 81.23,84.68 79.71,84.79 78.22,84.85 76.81,84.94 75.51,85.11 74.34,85.41 73.30,85.88 72.40,86.55 71.61,87.42 70.89,88.48 70.22,89.68 69.55,90.99 68.85,92.33 68.07,93.64 67.21,94.84 66.24,95.86 65.16,96.66 63.98,97.19 62.71,97.44 61.38,97.40 60.01,97.10 58.64,96.59 57.27,95.93 55.95,95.19 54.67,94.45 53.45,93.77 52.27,93.24 51.12,92.90 50.00,92.78 48.88,92.90 47.73,93.24 46.55,93.77 45.33,94.45 44.05,95.19 42.73,95.93 41.36,96.59 39.99,97.10 38.62,97.40 37.29,97.44 36.02,97.19 34.84,96.66 33.76,95.86 32.79,94.84 31.93,93.64 31.15,92.33 30.45,90.99 29.78,89.68 29.11,88.48 28.39,87.42 27.60,86.55 26.70,85.88 25.66,85.41 24.49,85.11 23.19,84.94 21.78,84.85 20.29,84.79 18.77,84.68 17.28,84.48 15.86,84.14 14.58,83.61 13.47,82.89 12.58,81.96 11.92,80.84 11.48,79.56 11.25,78.15 11.20,76.66 11.28,75.15 11.42,73.64 11.56,72.19 11.63,70.83 11.57,69.58 11.34,68.44 10.90,67.41 10.25,66.46 9.39,65.59 8.36,64.75 7.20,63.91 5.98,63.04 4.76,62.12 3.64,61.13 2.66,60.06 1.91,58.91 1.43,57.69 1.23,56.42 1.33,55.12 1.70,53.80 2.31,52.50 3.10,51.23 4.00,50.00 4.93,48.82 5.81,47.68 6.58,46.58 7.18,45.50 7.56,44.41 7.71,43.30 7.63,42.15 7.35,40.93 6.91,39.65 6.37,38.31 5.81,36.91 5.31,35.48 4.92,34.04 4.72,32.62 4.75,31.26 5.05,29.99 5.62,28.83 6.46,27.81 7.52,26.94 8.77,26.20 10.14,25.57 11.56,25.04 12.98,24.55 14.32,24.07 15.53,23.55 16.59,22.94 17.46,22.21 18.16,21.33 18.69,20.28 19.08,19.08 19.39,17.75 19.67,16.31 19.96,14.83 20.33,13.35 20.80,11.95 21.43,10.68 22.23,9.59 23.20,8.72 24.33,8.11 25.61,7.75 26.99,7.63 28.45,7.71 29.94,7.95 31.43,8.28 32.87,8.64 34.24,8.95 35.53,9.14 36.73,9.16 37.85,8.98 38.90,8.57 39.90,7.94 40.88,7.11 41.87,6.13 42.88,5.06 43.94,3.98 45.05,2.95 46.23,2.06 47.45,1.37 48.72,0.93 50.00,0.78 51.28,0.93 52.55,1.37 53.77,2.06 54.95,2.95 56.06,3.98 57.12,5.06 58.13,6.13 59.12,7.11 60.10,7.94 61.10,8.57 62.15,8.98 63.27,9.16 64.47,9.14 65.76,8.95 67.13,8.64 68.57,8.28 70.06,7.95 71.55,7.71 73.01,7.63 74.39,7.75 75.67,8.11 76.80,8.72 77.77,9.59 78.57,10.68 79.20,11.95 79.67,13.35 80.04,14.83 80.33,16.31 80.61,17.75 80.92,19.08 81.31,20.28 81.84,21.33 82.54,22.21 83.41,22.94 84.47,23.55 85.68,24.07 87.02,24.55 88.44,25.04 89.86,25.57 91.23,26.20 92.48,26.94 93.54,27.81 94.38,28.83 94.95,29.99 95.25,31.26 95.28,32.62 95.08,34.04 94.69,35.48 94.19,36.91 93.63,38.31 93.09,39.65 92.65,40.93 92.37,42.15 92.29,43.30 92.44,44.41 92.82,45.50 93.42,46.58 94.19,47.68 95.07,48.82"/></svg><div class="in"><div style="position:relative;width:44cqw;height:calc(44cqw * 0.88)"><div style="font-family:K;font-weight:400;font-synthesis:none;color:#4F0423;font-size:calc(44cqw * 0.625);line-height:.9;text-align:center;white-space:nowrap;letter-spacing:-.02em">선물</div><img src="../../v3/m/ill_zunge.svg" style="position:absolute;left:0;top:calc(44cqw * 0.28);width:44cqw"></div><div style="font-size:5.4cqw;margin-top:2.4cqw;line-height:1">Ein Geschenk<br>von Mmaah!</div></div></div></div><script>
+function fitStapel(st){
+  const ziel=parseFloat(st.dataset.w), mh=parseFloat(st.dataset.maxh||0), mitte=st.classList.contains('mitte');
+  let W=ziel;
+  const setz=W=>{st.style.width=W+'px';
+    st.querySelectorAll(':scope>.z').forEach(z=>{ if(z.dataset.k){z.style.fontSize=(W*z.dataset.k)+'px';return}
+      z.style.fontSize='100px'; const w=z.getBoundingClientRect().width; z.style.fontSize=(100*W/w*(z.dataset.f||1))+'px'});
+    st.querySelectorAll(':scope>.reihe').forEach(r=>{const s=r.querySelector('.senk'), x=r.querySelector('.rest');
+      x.style.fontSize='100px'; const wx=x.getBoundingClientRect().width;
+      // rest füllt die Breite minus senkrechtes Wort, senkrechtes Wort so hoch wie rest
+      let rest=W*0.78; for(let i=0;i<4;i++){x.style.fontSize=(100*rest/wx)+'px'; const hx=x.getBoundingClientRect().height;
+        s.style.fontSize=(hx*0.3)+'px'; const ws=s.getBoundingClientRect().width; rest=W-ws-W*0.02}
+      x.style.fontSize=(100*rest/wx)+'px'; s.style.marginRight=(W*0.02)+'px'; });
+  };
+  setz(W); let n=0;
+  while(mh && st.getBoundingClientRect().height>mh && n<80){W*=0.97;setz(W);n++}
+  if(mitte && !st.classList.contains('fluss')) st.style.left=(parseFloat(st.dataset.x)+(ziel-W)/2)+'px';
+}
+Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode().catch(()=>0))]).then(()=>{
+  document.querySelectorAll('.stapel').forEach(fitStapel); document.body.dataset.fertig=1});
+</script></body></html>

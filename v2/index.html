@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ausgepackt. · Mmaah × Bibigo · Version 2</title>
+<link rel="icon" href="../tools/fonts/logo.svg">
+<style>
+@font-face{font-family:A;src:url("../tools/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:A;src:url("../tools/fonts/archivo-ext.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:K;src:url("../tools/fonts/BlackHanSans-Regular.ttf");font-display:swap}
+:root{--o:#FF4005;--p:#4F0423;--n:#1b010c;--n2:#2a0313;--g:#FDE233;--c:#FCFAF7;--rand:clamp(18px,4.6vw,80px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--n);color:var(--c);font:17px/1.55 A,system-ui,sans-serif;overflow-x:hidden}
+img,video,canvas{display:block;max-width:100%}
+a{color:var(--g)}
+.d{font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:.86;letter-spacing:-.02em}
+.d o{color:var(--o);font-style:normal}
+.k{font-family:K;font-weight:400;font-synthesis:none}
+.mono{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--rand)}
+nav{position:fixed;inset:0 0 auto;z-index:60;display:flex;align-items:center;gap:24px;padding:16px var(--rand);background:linear-gradient(#1b010ccc,#1b010c00);pointer-events:none}
+nav *{pointer-events:auto}
+nav img{height:30px}
+nav a{color:var(--c);text-decoration:none;opacity:.8}
+nav a:hover{opacity:1;color:var(--g)}
+nav .sp{flex:1}
+nav .zur{background:var(--c);color:var(--p);opacity:1;border-radius:99px;padding:9px 16px}
+/* Hero mit 3D */
+.hero{position:relative;height:420vh}
+.buehne{position:sticky;top:0;height:100svh;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,#3b0619 0%,var(--n) 70%)}
+.buehne canvas{position:absolute;inset:0;z-index:2;width:100%!important;height:100%!important}
+.buehne .titel{position:absolute;left:var(--rand);right:var(--rand);top:14vh;z-index:1;text-align:center;pointer-events:none}
+.buehne .titel h1{font-size:clamp(30px,10.4vw,200px)}
+.buehne .titel h1 .k{display:block;color:var(--o);font-size:.42em;letter-spacing:0;margin-bottom:.05em}
+.buehne .zeile{position:absolute;left:50%;bottom:9vh;z-index:3;text-align:center;width:max-content;max-width:calc(100% - 2*var(--rand));background:#1b010ce6;padding:.45em .7em;border-radius:.4em;translate:-50% 0;font-weight:900;font-stretch:115%;text-transform:uppercase;font-size:clamp(22px,3vw,46px);line-height:1;opacity:0;transform:translateY(20px);transition:opacity .5s,transform .5s}
+.buehne .zeile.an{opacity:1;transform:none}
+.buehne .zeile b{color:var(--g)}
+.buehne .hinweis{position:absolute;left:50%;bottom:2vh;z-index:4;transform:translateX(-50%);z-index:3;opacity:.6}
+.buehne .fallback{position:absolute;inset:0;display:none;place-items:center;color:var(--c);opacity:.7}
+/* Band */
+.band{background:var(--o);color:var(--p);white-space:nowrap;overflow:hidden;font-family:K;font-size:clamp(28px,3vw,44px);line-height:1;padding:.32em 0}
+.band div{display:inline-block;animation:lauf 28s linear infinite}
+.band span{padding:0 .45em}
+@keyframes lauf{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.band div{animation:none}}
+section{padding:clamp(70px,10vw,140px) 0}
+h2.d{font-size:clamp(46px,7vw,120px);margin-bottom:.4em}
+.lead{font-size:clamp(18px,1.5vw,23px);max-width:38em;opacity:.88}
+/* Film */
+.film{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.film .player{position:relative;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 40px 90px rgba(0,0,0,.55);aspect-ratio:9/16;max-height:82vh;margin:0 auto}
+.film .player video{width:100%;height:100%;object-fit:cover}
+.film .ton{position:absolute;right:14px;bottom:14px;background:var(--c);color:var(--p);border:0;border-radius:99px;padding:10px 16px;font:800 13px A;text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+.formate{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.formate button{font:800 13px A;text-transform:uppercase;letter-spacing:.06em;color:var(--c);background:transparent;border:1.5px solid #fff4;border-radius:99px;padding:9px 15px;cursor:pointer}
+.formate button.an{background:var(--o);border-color:var(--o)}
+.skript{margin-top:18px;border-left:4px solid var(--o);padding:6px 0 6px 18px}
+.skript p{margin:7px 0;font-size:17px}
+.skript small{opacity:.6;font-size:13px;display:block}
+/* Key Visuals */
+.kvs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.6vw,22px);margin-top:36px}
+.kv{position:relative;border-radius:20px;overflow:hidden;background:var(--n2)}
+.kv img{width:100%;aspect-ratio:9/16;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.kv:hover img{transform:scale(1.04)}
+.kv .cap{position:absolute;left:0;right:0;bottom:0;padding:18px;background:#1b010cd9}
+.kv .cap b{font-weight:900;font-stretch:115%;text-transform:uppercase;display:block}
+.kv .cap small{opacity:.75;font-size:13px}
+.vergleich{position:relative;border-radius:20px;overflow:hidden;margin-top:40px;aspect-ratio:9/16;max-width:520px;user-select:none;touch-action:none}
+.vergleich img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vergleich .vorher{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.vergleich .griff{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:var(--g)}
+.vergleich .griff::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--g);color:var(--p);display:grid;place-items:center;font-weight:900}
+.vergleich .l,.vergleich .r{position:absolute;top:14px;background:#1b010ccc;border-radius:99px;padding:6px 12px}
+.vergleich .l{left:14px}.vergleich .r{right:14px}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:center}
+/* Kamerafahrten */
+.clips{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.6vw,22px);margin-top:30px}
+.clips video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;background:var(--n2)}
+/* Assets */
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.filter button{font:800 13px A;text-transform:uppercase;letter-spacing:.06em;color:var(--c);background:transparent;border:1.5px solid #fff4;border-radius:99px;padding:9px 15px;cursor:pointer}
+.filter button.an{background:var(--o);border-color:var(--o)}
+.galerie{columns:3 300px;column-gap:20px}
+.karte{break-inside:avoid;margin-bottom:20px;background:var(--n2);border-radius:16px;overflow:hidden}
+.karte .bild{cursor:zoom-in;padding:14px;background:repeating-conic-gradient(#25020f 0 25%,#2c0314 0 50%) 0 0/22px 22px}
+.karte img,.karte video{width:100%;border-radius:6px}
+.karte .txt{padding:12px 16px 16px}
+.karte b{display:block;font-weight:800;font-stretch:110%;text-transform:uppercase;font-size:15px}
+.karte small{opacity:.7;font-size:13px}
+.karte .dl{display:flex;gap:8px;margin-top:8px}
+.karte .dl a{font-size:12px;font-weight:800;text-transform:uppercase;text-decoration:none;background:#ffffff1a;color:var(--c);padding:5px 10px;border-radius:6px}
+.karte .dl a:hover{background:var(--o)}
+.karte .dl a.edit{background:#FDE233;color:#4F0423}
+.karte .dl a.edit:hover{background:#fff}
+.boxen{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.box{background:var(--n2);border-radius:16px;padding:24px}
+.box h3{font-weight:900;font-stretch:115%;text-transform:uppercase;font-size:19px;margin-bottom:8px;color:var(--g)}
+.box p,.box li{font-size:15px;opacity:.9}
+.box ul{padding-left:18px}
+footer{padding:40px var(--rand) 70px;opacity:.6;font-size:14px;border-top:1px solid #fff2;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+#lb{position:fixed;inset:0;z-index:100;background:#0d0006f2;display:none;place-items:center;padding:30px;cursor:zoom-out}
+#lb.an{display:grid}
+#lb img,#lb video{max-width:94vw;max-height:88vh;border-radius:8px}
+@media (max-width:900px){.film,.zwei,.kvs,.clips,.boxen{grid-template-columns:1fr}.kv img,.clips video{aspect-ratio:4/5}}
+@media (max-width:640px){nav{gap:12px}nav a.mono:not(.zur){display:none}nav .zur{padding:7px 12px;font-size:11px}body{overflow-x:hidden}.buehne .titel .mono{display:none}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="../"><img src="../tools/fonts/logo.svg" alt="Mmaah"></a>
+  <a class="mono" href="#film">Film</a><a class="mono" href="#kv">Key Visuals</a><a class="mono" href="#assets">Assets</a>
+  <span class="sp"></span>
+  <a class="mono zur" href="../">← Versionen</a>
+</nav>
+
+<header class="hero" id="oben">
+  <div class="buehne">
+    <canvas id="szene"></canvas>
+    <div class="titel"><span class="mono" style="color:var(--g)">Version 2 · Mmaah × Bibigo</span>
+      <h1 class="d" style="margin-top:12px"><span class="k">선물</span>Ausge<o>packt.</o></h1></div>
+    <div class="zeile" data-von="0.10" data-bis="0.34">Erst Chicken.</div>
+    <div class="zeile" data-von="0.34" data-bis="0.58">Dann Geschenk.</div>
+    <div class="zeile" data-von="0.58" data-bis="1.01">Gratis Bibigo Ramen zu jeder Bestellung ab <b>10&nbsp;€</b></div>
+    <div class="hinweis mono">Scrollen ↓</div>
+    <div class="fallback mono">3D lädt…</div>
+  </div>
+</header>
+
+<div class="band"><div>%%BAND%%</div></div>
+
+<section id="idee"><div class="wrap zwei">
+  <div>
+    <span class="mono" style="color:var(--o)">Die Idee</span>
+    <h2 class="d" style="margin-top:14px">Zweimal<br><o>auspacken.</o></h2>
+    <p class="lead">Weihnachten ist Auspacken. Bei Mmaah packt man diesmal zweimal aus: erst das Essen, dann das Geschenk. Der Bibigo Cup kommt eingepackt wie ein koreanisches Geschenk, in Aubergine Stoff mit oranger Schleife. Und genau wie im Brief gedacht: Man nimmt ihn mit und genießt ihn später zuhause.</p>
+  </div>
+  <div class="boxen" style="grid-template-columns:1fr;margin:0">
+    <div class="box"><h3>Mechanik</h3><p>Gratis Bibigo Ramen Cup zu jeder Bestellung ab 10 € im Store, ab 15.12., solange der Vorrat reicht, nur in teilnehmenden Stores.</p></div>
+    <div class="box"><h3>Was neu ist</h3><p>Key Visuals aus Midjourney mit echtem Produkt (Higgsfield), eine 3D Szene, die auf der Seite und im Film läuft, Kamerafahrten, Sprecher und derselbe K-Pop Beat.</p></div>
+  </div>
+</div></section>
+
+<section id="film" style="background:var(--n2)"><div class="wrap film">
+  <div class="player"><video id="film" src="assets/video/v2_film_story.mp4" poster="assets/v2_03_story_auspack.png" playsinline loop muted autoplay></video><button class="ton" id="ton">🔊 Ton an</button></div>
+  <div>
+    <span class="mono" style="color:var(--o)">Der Film · 15 s</span>
+    <h2 class="d" style="margin-top:14px">Mit <o>Stimme.</o><br>Mit Beat.</h2>
+    <p class="lead">Winternacht, das Geschenk packt sich in 3D aus, der Drop des Beats kommt genau beim Auspacken, dann später zuhause. Derselbe K-Pop Beat wie in Version 1, dazu ein Sprecher.</p>
+    <div class="formate" id="formate">
+      <button class="an" data-v="assets/video/v2_film_story.mp4" data-r="9/16">Story 9:16</button>
+      <button data-v="assets/video/v2_film_feed.mp4" data-r="4/5">Feed 4:5</button>
+      <button data-v="assets/video/v2_film_screen.mp4" data-r="16/9">Screen 16:9</button>
+    </div>
+    <div class="skript">
+      <p>„Dieses Jahr gibt's bei Mmaah was zum Auspacken.“</p>
+      <p>„Zu jeder Bestellung ab zehn Euro: ein Bibigo Ramen. Gratis.“</p>
+      <p>„Zum Mitnehmen. Für später.“</p>
+      <p>„Ab fünfzehnten Dezember. Solange der Vorrat reicht. Mmaah!“</p>
+      <small>Sprecher: ElevenLabs über Higgsfield (Stimme Brooks) · Musik: K-Pop Beat aus Version 1 · KI Stimme, vor Livegang abhören</small>
+    </div>
+  </div>
+</div></section>
+
+<div class="band"><div>%%BAND%%</div></div>
+
+<section id="kv"><div class="wrap">
+  <span class="mono" style="color:var(--o)">Key Visuals</span>
+  <h2 class="d" style="margin-top:14px">Midjourney Szene.<br><o>Echtes Produkt.</o></h2>
+  <p class="lead">Die Szenen entstehen in Midjourney (V8.2, Raw). Danach setzt Higgsfield Nano Banana Pro die echten Produkte ein: den Mmaah Bucket und die echten Bibigo Cups, damit keine erfundene Verpackung im Bild steht.</p>
+  <div class="kvs">
+    <div class="kv"><img src="img/kv1_winternacht.jpg" alt="Winternacht mit Mmaah Bucket" loading="lazy"><div class="cap"><b>Erst Chicken.</b><small>Winternacht in Berlin, Bucket und Geschenk</small></div></div>
+    <div class="kv"><img src="img/kv2_auspacken.jpg" alt="Auspacken des Bibigo Cups" loading="lazy"><div class="cap"><b>Ausgepackt.</b><small>Die Schleife geht auf, darin der Bibigo Cup</small></div></div>
+    <div class="kv"><img src="img/kv3_zuhause.jpg" alt="Nudeln aus dem Bibigo Cup zuhause" loading="lazy"><div class="cap"><b>Für später.</b><small>Zuhause, Lichterkette, dampfende Nudeln</small></div></div>
+  </div>
+  <div class="zwei" style="margin-top:60px">
+    <div class="vergleich" id="vgl">
+      <img src="img/kv3_zuhause.jpg" alt="Mit echtem Produkt">
+      <img class="vorher" src="img/kv3_zuhause_mj.jpg" alt="Midjourney Rohbild">
+      <div class="griff"></div><span class="l mono">Midjourney roh</span><span class="r mono">Echtes Produkt</span>
+    </div>
+    <div><h3 class="d" style="font-size:clamp(34px,4vw,64px)">Vorher.<br><o>Nachher.</o></h3><p class="lead" style="margin-top:16px">Links das Rohbild aus Midjourney mit einem erfundenen Cup, rechts dieselbe Szene mit dem echten Bibigo Extra Spicy Kimchi Cup. Regler ziehen.</p><p style="opacity:.6;font-size:14px;margin-top:14px">Szenen sind KI generiert und als solche gekennzeichnet, die Produkte sind echt.</p></div>
+  </div>
+</div></section>
+
+<section id="fahrten" style="background:var(--n2)"><div class="wrap">
+  <span class="mono" style="color:var(--o)">Kamerafahrten</span>
+  <h2 class="d" style="margin-top:14px">Die Bilder <o>bewegen</o> sich.</h2>
+  <p class="lead">Aus jedem Key Visual wird mit Higgsfield eine 5 Sekunden Kamerafahrt: Push in durch den Schnee, die Schleife geht auf, ein Bogen um den dampfenden Cup.</p>
+  <div class="clips">
+    <video src="assets/video/clip_kv1.mp4" poster="img/kv1_winternacht.jpg" muted loop playsinline autoplay preload="metadata"></video>
+    <video src="assets/video/clip_kv2.mp4" poster="img/kv2_auspacken.jpg" muted loop playsinline autoplay preload="metadata"></video>
+    <video src="assets/video/clip_kv3.mp4" poster="img/kv3_zuhause.jpg" muted loop playsinline autoplay preload="metadata"></video>
+  </div>
+</div></section>
+
+<section id="assets"><div class="wrap">
+  <span class="mono" style="color:var(--o)">Alle Assets Version 2</span>
+  <h2 class="d" style="margin-top:14px">Das Paket.</h2>
+  <div class="filter" id="filter">
+    <button class="an" data-f="alle">Alle</button><button data-f="film">Filme</button><button data-f="druck">Druck</button><button data-f="feed">Feed</button><button data-f="story">Story</button><button data-f="screen">Screens &amp; Google</button>
+  </div>
+  <div class="galerie" id="galerie"></div>
+</div></section>
+
+<section style="background:var(--n2)"><div class="wrap">
+  <span class="mono" style="color:var(--o)">Texte</span>
+  <h2 class="d" style="margin-top:14px">Was dazu <o>gepostet</o> wird.</h2>
+  <div class="boxen">
+    <div class="box"><h3>Ad · Erst Chicken.</h3><p>Erst Chicken, dann Geschenk. Ab 15.12. gibt's bei Mmaah zu jeder Bestellung ab 10 € einen Bibigo Ramen Cup gratis dazu. Solange der Vorrat reicht.</p></div>
+    <div class="box"><h3>Ad · Ausgepackt.</h3><p>Dieses Jahr packst du bei uns zweimal aus. Zu jeder Bestellung ab 10 € gibt's einen Bibigo Ramen gratis, eingepackt wie ein Geschenk. Ab 15.12. im Store.</p></div>
+    <div class="box"><h3>Ad · Für später.</h3><p>Heute Korean Fried Chicken, morgen Ramen. Ab 15.12. gibt's den Bibigo Cup gratis zu jeder Bestellung ab 10 €. Für später. Solange der Vorrat reicht.</p></div>
+  </div>
+  <p style="margin-top:22px;font-size:14px;opacity:.75">Pflichtzeile überall: Ab 10 € Bestellwert im Store. Pro Bestellung ein Ramen Cup. Solange der Vorrat reicht. Nur in teilnehmenden Stores.</p>
+</div></section>
+
+<section><div class="wrap">
+  <span class="mono" style="color:var(--o)">Noch offen</span>
+  <div class="boxen">
+    <div class="box"><h3>Koreanisch</h3><p>선물 muss Andreas oder Sebastian freigeben.</p></div>
+    <div class="box"><h3>KI Kennzeichnung</h3><p>Szenen sind KI generiert, auf den Assets klein vermerkt. Stimme ist eine KI Stimme, vor Livegang abhören.</p></div>
+    <div class="box"><h3>Partner</h3><p>Bibigo Freigabe der Motive, Lieferando Zusage, Liste der teilnehmenden Stores.</p></div>
+  </div>
+</div></section>
+
+<footer><span>Mmaah × Bibigo · Version 2 „Ausgepackt.“ · Entwurf 04.12.2026</span><a href="../">Alle Versionen</a></footer>
+<div id="lb"></div>
+
+<script>
+// Band füllen
+document.querySelectorAll('.band div').forEach(b => b.innerHTML = '<span>선물</span><span>AUSGEPACKT.</span>'.repeat(16));
+// Assets
+const A = [
+  {f:"film", d:"v2_film_story", t:"Film Story 9:16", m:"15 s mit Stimme", v:"assets/video/v2_film_story.mp4"},
+  {f:"film", d:"v2_film_feed", t:"Film Feed 4:5", m:"15 s mit Stimme", v:"assets/video/v2_film_feed.mp4"},
+  {f:"film", d:"v2_film_screen", t:"Film Screen 16:9", m:"15 s mit Stimme", v:"assets/video/v2_film_screen.mp4"},
+  {f:"druck", d:"v2_01_kundenstopper_A1", t:"Kundenstopper A1", m:"594 × 841 mm + 3 mm Beschnitt", pdf:1},
+  {f:"druck", d:"v2_05_kassenschild_A5", t:"Kassenschild A5", m:"148 × 210 mm + 3 mm Beschnitt", pdf:1},
+  {f:"druck", d:"v2_07_sticker_60mm", t:"Sticker rund", m:"60 mm + 2 mm Beschnitt", pdf:1},
+  {f:"feed", d:"v2_02_feed_winter", t:"Feed · Erst Chicken.", m:"1080 × 1350"},
+  {f:"feed", d:"v2_02_feed_auspack", t:"Feed · Ausgepackt.", m:"1080 × 1350"},
+  {f:"feed", d:"v2_02_feed_spaeter", t:"Feed · Für später.", m:"1080 × 1350"},
+  {f:"story", d:"v2_03_story_winter", t:"Story · Erst Chicken.", m:"1080 × 1920, Meta Schutzzonen frei"},
+  {f:"story", d:"v2_03_story_auspack", t:"Story · Ausgepackt.", m:"1080 × 1920, Meta Schutzzonen frei"},
+  {f:"story", d:"v2_03_story_spaeter", t:"Story · Für später.", m:"1080 × 1920, Meta Schutzzonen frei"},
+  {f:"screen", d:"v2_06_screen_quer", t:"One Screen quer", m:"1920 × 1080"},
+  {f:"screen", d:"v2_06_screen_hoch", t:"One Screen hoch", m:"1080 × 1920"},
+  {f:"screen", d:"v2_04_google_post", t:"Google Business Post", m:"1200 × 900"},
+];
+const g = document.getElementById('galerie');
+g.innerHTML = A.map(a => `<div class="karte" data-f="${a.f}"><div class="bild" data-src="${a.v || 'assets/' + a.d + '.png'}" data-video="${a.v ? 1 : ''}">${a.v
+  ? `<video src="${a.v}" muted loop playsinline autoplay preload="metadata"></video>`
+  : `<img src="assets/${a.d}.png" alt="${a.t}" loading="lazy">`}</div>
+  <div class="txt"><b>${a.t}</b><small>${a.m}</small><div class="dl">${a.v ? `<a href="${a.v}" download>MP4</a>` : `<a href="assets/${a.d}.png" download>PNG</a>`}${a.pdf ? `<a href="assets/${a.d}.pdf" target="_blank">PDF Druck</a>` : ''}${a.v ? '' : `<a href="../edit/?a=v2/${a.d}" class="edit" aria-label="${a.t} im Editor bearbeiten">Edit</a>`}</div></div></div>`).join('');
+document.getElementById('filter').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filter button').forEach(x => x.classList.toggle('an', x === b));
+  document.querySelectorAll('.karte').forEach(k => k.style.display = (b.dataset.f === 'alle' || k.dataset.f === b.dataset.f) ? '' : 'none'); });
+const lb = document.getElementById('lb');
+g.addEventListener('click', e => { const b = e.target.closest('.bild'); if (!b) return;
+  lb.innerHTML = b.dataset.video ? `<video src="${b.dataset.src}" controls autoplay loop playsinline></video>` : `<img src="${b.dataset.src}" alt="">`; lb.classList.add('an'); });
+lb.addEventListener('click', e => { if (e.target.tagName !== 'VIDEO') { lb.classList.remove('an'); lb.innerHTML = ''; } });
+addEventListener('keydown', e => { if (e.key === 'Escape') { lb.classList.remove('an'); lb.innerHTML = ''; } });
+// Film Formate und Ton
+const film = document.getElementById('film'), ton = document.getElementById('ton');
+ton.onclick = () => { film.muted = !film.muted; if (!film.muted) { film.currentTime = 0; film.play(); } ton.textContent = film.muted ? '🔊 Ton an' : '🔇 Ton aus'; };
+document.getElementById('formate').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#formate button').forEach(x => x.classList.toggle('an', x === b));
+  film.parentElement.style.aspectRatio = b.dataset.r; film.src = b.dataset.v; film.play(); });
+// Vorher Nachher
+const vgl = document.getElementById('vgl');
+const zieh = e => { const r = vgl.getBoundingClientRect(); const x = Math.min(100, Math.max(0, ((e.clientX ?? e.touches[0].clientX) - r.left) / r.width * 100)); vgl.style.setProperty('--x', x + '%'); };
+vgl.addEventListener('pointerdown', e => { zieh(e); vgl.setPointerCapture(e.pointerId); vgl.onpointermove = zieh; });
+vgl.addEventListener('pointerup', () => vgl.onpointermove = null);
+</script>
+<script type="module">
+// 3D Hero: Scroll steuert die Zeit der Szene (0 bis 5 s)
+const canvas = document.getElementById('szene'), hero = document.getElementById('oben');
+const zeilen = [...document.querySelectorAll('.buehne .zeile')];
+const reduziert = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let szene = null, ziel = 0, jetzt = 0;
+try {
+  const m = await import('./3d/geschenk.js');
+  szene = await m.erstellen(canvas, { hintergrund: 'transparent', schnee: true, bucket: true, pixelRatio: Math.min(devicePixelRatio, 1.75) });
+  await szene.bereit;
+  const groesse = () => szene.groesse(canvas.clientWidth, canvas.clientHeight);
+  addEventListener('resize', groesse); groesse();
+} catch (e) { console.error(e); document.querySelector('.fallback').style.display = 'grid'; document.querySelector('.fallback').textContent = '3D nicht verfügbar'; }
+function fortschritt() { const r = hero.getBoundingClientRect(); return Math.min(1, Math.max(0, -r.top / (r.height - innerHeight))); }
+function schleife() {
+  const p = reduziert ? 1 : fortschritt();
+  ziel = 0.62 + p * 4.38;   // Geschenk steht schon beim Laden, Scroll packt aus
+  jetzt += (ziel - jetzt) * 0.12;
+  if (Math.abs(ziel - jetzt) < 0.001) jetzt = ziel;
+  if (szene) szene.renderAt(jetzt);
+  zeilen.forEach(z => z.classList.toggle('an', p >= +z.dataset.von && p < +z.dataset.bis));
+  requestAnimationFrame(schleife);
+}
+schleife();
+</script>
+</body>
+</html>
